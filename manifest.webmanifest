@@ -1,0 +1,17 @@
+{
+  "name": "NIMCET Compass \u2014 Syllabus Tracker",
+  "short_name": "NIMCET Compass",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "Track NIMCET syllabus lectures, practice and revision.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
